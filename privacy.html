@@ -22,41 +22,51 @@
 
 <main class="wrap">
 <div lang="ja">
-  <p class="mute">最終更新日: 2026年11月19日</p>
+  <p class="mute">最終更新日: 2026年12月7日</p>
   <div class="card">
-    <p>PackList（以下「本アプリ」）は、旅行や出張の荷造りを手伝うアプリです。本アプリは、利用者の個人情報を収集しません。荷造りのリスト、メモ、一緒に行く人の名前、設定などは、すべて利用者の端末の中にだけ保存されます。</p>
+    <p>PackList（以下「本アプリ」）は、旅行や出張の荷造りを手伝うアプリです。荷造りのリスト、メモ、一緒に行く人の名前、設定などは、すべて利用者の端末の中にだけ保存され、開発者に送られることはありません。アカウント登録もありません。</p>
+    <p>無料版では、広告を表示するために Google AdMob を使っています。広告を配信する Google が、下の 4 に書く情報を集めます。PackList Plus を利用中の方には広告を表示せず、AdMob に広告のリクエストを送りません。</p>
   </div>
 
-  <h2>1. 集める情報</h2>
-  <div class="card">
-    <p>本アプリは、名前・メールアドレス・位置情報・端末の識別子・使い方の記録などを、開発者や第三者に送信しません（天気予報のために行き先の地名を送る場合は、5 を見てください）。アカウント登録もありません。</p>
-    <p>分析ツール、広告、トラッキングは使っていません。</p>
-  </div>
-
-  <h2>2. 端末に保存する情報</h2>
+  <h2>1. 端末に保存する情報</h2>
   <div class="card">
     <p>荷造りのリスト、テンプレート、ふりかえりの結果、設定は、端末の中（アプリ専用の保存領域）にだけ保存されます。アプリを削除するか、マイページの「すべてのデータを消す」で消えます。</p>
   </div>
 
-  <h2>3. 通知</h2>
+  <h2>2. 通知</h2>
   <div class="card">
     <p>準備のリマインダーは、端末の中で予約されるローカル通知です。通知の内容が外部に送られることはありません。</p>
   </div>
 
-  <h2>4. 課金（PackList Plus）</h2>
+  <h2>3. 課金（PackList Plus）と RevenueCat</h2>
   <div class="card">
-    <p>PackList Plus の購入は Apple の App Store を通じて行われます。支払い情報を本アプリや開発者が受け取ることはありません。本アプリは、購入が有効かどうかを確かめるために、端末上で App Store（StoreKit）に問い合わせます。</p>
+    <p>PackList Plus の購入は Apple の App Store を通じて行われます。支払い情報を本アプリや開発者が受け取ることはありません。</p>
+    <p>購入が有効かどうかの確認と、売上の集計のために <a href="https://www.revenuecat.com/privacy/">RevenueCat</a> を使っています。RevenueCat には、アプリが端末ごとに作る匿名の ID、購入した商品と購入・更新・解約の記録、国と通貨、アプリのバージョンが送られます。名前やメールアドレスは送りません。</p>
   </div>
 
-  <h2>5. 外部のサービス</h2>
+  <h2>4. 広告（Google AdMob）</h2>
   <div class="card">
-    <p>PackList Plus の「天気予報から持ち物を提案」を使うと、予報を調べるために、旅の行き先の地名と日付を天気予報サービス <a href="https://open-meteo.com/">Open-Meteo</a> に送ります。送るのは地名と日付だけで、名前や端末を識別する情報は送りません。予報を返す以外の目的では使われません。行き先が空のとき、または Plus を使っていないときは何も送りません。</p>
+    <p>無料版では、画面の下のバナー、作業の区切りの全画面広告、一覧の中の広告、見ると特典がもらえる広告（リワード広告）を表示します。広告の配信と効果の測定のため、Google は次の情報を集めます。</p>
+    <ul>
+      <li>広告 ID（IDFA。トラッキングを許可した場合のみ）や、アプリごとの識別子</li>
+      <li>IP アドレスと、そこから推定されるおおまかな地域</li>
+      <li>端末の種類、OS のバージョン、言語</li>
+      <li>広告の表示やタップの記録、アプリの不具合や性能の記録</li>
+    </ul>
+    <p>トラッキング（他社のアプリやウェブサイトをまたいだ情報の利用）は、iPhone の「トラッキングを許可」の確認で許可した場合だけ行われます。許可しなくても、アプリはすべての機能を使えます。設定アプリの「プライバシーとセキュリティ」→「トラッキング」からいつでも変えられます。</p>
+    <p>欧州経済領域・英国・スイスなどでは、広告の前に同意の画面を表示します。同意の内容は、マイページの「広告のプライバシー設定」から変えられます。</p>
+    <p>Google による情報の扱いは、<a href="https://policies.google.com/technologies/partner-sites">Google のパートナーのサイトやアプリでのデータの使い方</a> と <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a> に従います。</p>
+  </div>
+
+  <h2>5. そのほかの外部サービス</h2>
+  <div class="card">
+    <p>「天気予報から持ち物を提案」を使うと（PackList Plus、または広告を見て試しているとき）、予報を調べるために、旅の行き先の地名と日付を天気予報サービス <a href="https://open-meteo.com/">Open-Meteo</a> に送ります。送るのは地名と日付だけで、名前や端末を識別する情報は送りません。</p>
     <p>「探す」ボタンを押すと、Amazon の検索ページが開きます。共有ボタンを押すと、端末の共有画面が開き、送り先は利用者が選びます。リンク先のサービスでの情報の扱いは、それぞれのプライバシーポリシーに従います。</p>
   </div>
 
   <h2>6. 子ども</h2>
   <div class="card">
-    <p>本アプリは個人情報を集めないため、子どもの情報も集めません。</p>
+    <p>本アプリは 13 歳未満の子どもを対象にしていません。広告は一般向けの内容に限るよう設定しています。</p>
   </div>
 
   <h2>7. 変更</h2>
@@ -72,41 +82,51 @@
 </div>
 
 <div lang="en">
-  <p class="mute">Last updated: November 19, 2026</p>
+  <p class="mute">Last updated: December 7, 2026</p>
   <div class="card">
-    <p>PackList ("the app") helps you pack for trips. The app does not collect personal information. Your packing lists, notes, companion names and settings are stored only on your device.</p>
+    <p>PackList ("the app") helps you pack for trips. Your packing lists, notes, companion names and settings are stored only on your device and are never sent to the developer. There is no account to sign up for.</p>
+    <p>The free version shows ads served by Google AdMob. Google collects the information described in section 4 to serve them. If you have PackList Plus, the app shows no ads and sends no ad requests to AdMob.</p>
   </div>
 
-  <h2>1. Information we collect</h2>
-  <div class="card">
-    <p>The app does not send your name, email address, location, device identifiers or usage data to the developer or any third party (for the destination name sent to get a weather forecast, see section 5). There is no account to sign up for.</p>
-    <p>The app uses no analytics, advertising or tracking.</p>
-  </div>
-
-  <h2>2. Data stored on your device</h2>
+  <h2>1. Data stored on your device</h2>
   <div class="card">
     <p>Lists, templates, trip reviews and settings are stored only in the app's storage on your device. They are removed when you delete the app or choose "Erase all data" on the Me tab.</p>
   </div>
 
-  <h2>3. Notifications</h2>
+  <h2>2. Notifications</h2>
   <div class="card">
     <p>Prep reminders are local notifications scheduled on your device. Their contents are never sent anywhere.</p>
   </div>
 
-  <h2>4. Purchases (PackList Plus)</h2>
+  <h2>3. Purchases (PackList Plus) and RevenueCat</h2>
   <div class="card">
-    <p>PackList Plus is purchased through Apple's App Store. Neither the app nor the developer receives your payment information. To check whether your purchase is active, the app asks the App Store (StoreKit) on your device.</p>
+    <p>PackList Plus is purchased through Apple's App Store. Neither the app nor the developer receives your payment information.</p>
+    <p>To check whether your purchase is active and to measure sales, the app uses <a href="https://www.revenuecat.com/privacy/">RevenueCat</a>. RevenueCat receives an anonymous ID the app creates for your device, the products you bought and the records of purchases, renewals and cancellations, your country and currency, and the app version. Your name and email address are never sent.</p>
+  </div>
+
+  <h2>4. Advertising (Google AdMob)</h2>
+  <div class="card">
+    <p>The free version shows a banner at the bottom of the screen, full-screen ads between tasks, ads within lists, and ads you can choose to watch for a reward (rewarded ads). To serve and measure ads, Google collects:</p>
+    <ul>
+      <li>The advertising identifier (IDFA, only if you allow tracking) and app-specific identifiers</li>
+      <li>Your IP address and the approximate location derived from it</li>
+      <li>Device type, OS version and language</li>
+      <li>Records of ad views and taps, and app crash and performance data</li>
+    </ul>
+    <p>Tracking (using your data across other companies' apps and websites) happens only if you allow it in the iPhone's "Allow Tracking" prompt. Every feature works without allowing it, and you can change it anytime in Settings → Privacy &amp; Security → Tracking.</p>
+    <p>In the European Economic Area, the UK and Switzerland, the app shows a consent form before ads. You can change your choices from "Ad privacy settings" on the Me tab.</p>
+    <p>Google handles this data under <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
   </div>
 
   <h2>5. Other services</h2>
   <div class="card">
-    <p>When you use "Packing suggestions from the forecast" in PackList Plus, the app sends your trip's destination name and dates to the weather service <a href="https://open-meteo.com/">Open-Meteo</a> to get the forecast. Only the place name and dates are sent, never your name or anything that identifies your device, and they are used only to return the forecast. Nothing is sent if the destination is empty or you don't use Plus.</p>
+    <p>When you use "Packing suggestions from the forecast" (with PackList Plus, or while trying it after watching an ad), the app sends your trip's destination name and dates to the weather service <a href="https://open-meteo.com/">Open-Meteo</a>. Only the place name and dates are sent, never your name or anything that identifies your device.</p>
     <p>The "Browse" button opens an Amazon search page. The share button opens your device's share sheet, and you choose where to send. Those services handle information under their own privacy policies.</p>
   </div>
 
   <h2>6. Children</h2>
   <div class="card">
-    <p>Because the app collects no personal information, it collects none from children either.</p>
+    <p>The app is not directed at children under 13. Ads are limited to content suitable for general audiences.</p>
   </div>
 
   <h2>7. Changes</h2>
